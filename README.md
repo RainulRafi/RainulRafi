@@ -2,8 +2,6 @@ I'm a Flutter app developer from Dhaka, building Android apps with Dart.
 
 I'm studying CSE at Northern University Bangladesh, graduating in January 2027.
 
-I'm learning app development with Flutter and AI at Ostad.
-
 I'm looking for an entry-level Flutter developer role or internship.
 
 <br/>
