@@ -1,3 +1,5 @@
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=58A6FF&width=480&lines=Hi%2C+I'm+Rainul+Hossain+Rafi;Flutter+App+Developer;CSE+Student+from+Dhaka" alt="Rainul Hossain Rafi, Flutter App Developer" />
+
 I'm a Flutter app developer from Dhaka, building Android apps with Dart.
 
 I'm studying CSE at Northern University Bangladesh, graduating in January 2027.
@@ -6,7 +8,7 @@ I'm looking for an entry-level Flutter developer role or internship.
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RainulRafi&layout=compact&hide=html,css,jupyter%20notebook&card_width=420&theme=github_dark&hide_border=true" width="420" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RainulRafi&theme=github_dark&exclude=HTML,CSS,Jupyter%20Notebook" height="195" alt="Languages by repository" />
 
 <img src="https://streak-stats.demolab.com?user=RainulRafi&theme=github-dark-blue&hide_border=true" width="420" alt="GitHub contribution streak" />
 
@@ -17,6 +19,10 @@ I'm looking for an entry-level Flutter developer role or internship.
 - **Testing:** unit, widget, integration and accessibility testing
 - **Tools:** Git, GitHub Actions, Android Studio, VS Code
 - **Languages:** Dart, SQL, Python, C, C++, JavaScript
+
+### Contributions
+
+<img src="https://raw.githubusercontent.com/RainulRafi/RainulRafi/output/snake.svg" width="100%" alt="Snake animation over my contribution graph" />
 
 ### Where to find me
 
