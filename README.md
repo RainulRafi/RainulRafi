@@ -2,10 +2,6 @@
 
 I'm a Flutter app developer from Dhaka, building Android apps with Dart.
 
-I'm studying CSE at Northern University Bangladesh, graduating in January 2027.
-
-I'm looking for an entry-level Flutter developer role or internship.
-
 <br/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RainulRafi&theme=github_dark&exclude=HTML,CSS,Jupyter%20Notebook" height="195" alt="Languages by repository" />
